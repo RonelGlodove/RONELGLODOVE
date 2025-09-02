@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Simple Tetris</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="board" width="240" height="480"></canvas>
+
+<div class="panel">
+  <h3>Next</h3>
+  <canvas id="next" width="120" height="120"></canvas>
+
+  <h3>Hold</h3>
+  <canvas id="hold" width="120" height="120"></canvas>
+
+  <h3>Info</h3>
+  <div class="info">
+    <div>Score: <span id="score">0</span></div>
+    <div>Lines: <span id="lines">0</span></div>
+    <div>Level: <span id="level">1</span></div>
+    <div class="small" id="status">Press Space to start / pause</div>
+    <div id="controls" class="small">
+      Controls:<br>
+      ← → : move<br>
+      ↑ : rotate<br>
+      ↓ : soft drop<br>
+      Space : hard drop<br>
+      Shift : hold
+    </div>
+    <button id="startBtn">Start / Restart</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
